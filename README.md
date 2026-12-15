@@ -13,6 +13,16 @@ O objetivo foi criar uma experiência de navegação simples, moderna e responsi
 
 Este projeto permitiu-me colocar em prática os conhecimentos de HTML, CSS e JavaScript, desde a construção das páginas até aos ajustes finais de design e responsividade.
 
+
+## 📸 Pré-visualização
+
+![Página inicial do Lusitile Cerâmica](lusitile-inicio.png)
+
+## 🌐 Experimentar o website
+
+[Visitar Lusitile Cerâmica](https://chrisfernandes2025.github.io/Lusitile-Cer-mica/)
+
+
 ## ✨ Funcionalidades desenvolvidas
 
 - Website responsivo para computador, tablet e telemóvel
