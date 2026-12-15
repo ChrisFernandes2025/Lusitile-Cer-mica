@@ -1,51 +1,87 @@
-Lusitile Cerâmica
 
-Projeto académico de desenvolvimento Front-End para uma empresa fictícia do setor da cerâmica.
+# 🏠 Lusitile Cerâmica
 
-O objetivo do projeto foi desenvolver um website institucional responsivo, aplicando conhecimentos de HTML, CSS e JavaScript.
+### Website Institucional | Projeto Front-End
 
-Tecnologias utilizadas
+Projeto desenvolvido por **Christina Fernandes** durante o estágio de Front-End Development na **Digiruptiva (DigiUp)**.
+
+## 💜 Sobre o projeto
+
+O Lusitile Cerâmica é um website desenvolvido para uma empresa fictícia do setor da cerâmica.
+
+O objetivo foi criar uma experiência de navegação simples, moderna e responsiva, apresentando produtos, informações institucionais e diferentes funcionalidades interativas.
+
+Este projeto permitiu-me colocar em prática os conhecimentos de HTML, CSS e JavaScript, desde a construção das páginas até aos ajustes finais de design e responsividade.
+
+## ✨ Funcionalidades desenvolvidas
+
+- Website responsivo para computador, tablet e telemóvel
+- Página inicial com apresentação da marca
+- Página Sobre com informações institucionais
+- Catálogo e galerias de produtos cerâmicos
+- Efeitos hover e flip nos cartões de produtos
+- Página de contactos com formulário
+- Página de carrinho e calculadora
+- Banner de consentimento de cookies
+- Páginas de Política de Privacidade e Cookies
+- Menu de navegação entre páginas
+- Rodapé responsivo
+
+## 🛠️ Tecnologias utilizadas
 
 - HTML5
 - CSS3
 - JavaScript
+- Flexbox e CSS Grid
+- Media Queries
+- Git e GitHub
+- Visual Studio Code
 
-Funcionalidades
+## 📂 Estrutura do projeto
 
-- Website responsivo para desktop, tablet e mobile
-- Menu de navegação entre páginas
-- Página inicial institucional
-- Página Sobre
-- Página de Produtos
-- Galerias de produtos
-- Efeito flip nos cartões de produtos
-- Página de Contactos com formulário
-- Banner de cookies
-- Política de Privacidade
-- Política de Cookies
-- Footer responsivo
+- `index.html` - Página inicial
+- `sobre.html` - Sobre a empresa
+- `produtos.html` - Catálogo de produtos
+- `contatos.html` - Contactos
+- `carrinho.html` - Carrinho
+- `cookies.html` - Política de Cookies
+- `privacidade.html` - Política de Privacidade
+- `style.css` - Estilos e responsividade
+- `script.js` - Funcionalidades JavaScript
+- `imagens/` - Imagens utilizadas no website
 
-Estrutura do projeto
+## 🎯 O que aprendi
 
-O website é composto pelas seguintes páginas:
+Durante o desenvolvimento deste projeto, tive a oportunidade de aprofundar os meus conhecimentos em:
 
-- "index.html" - Página inicial
-- "sobre.html" - Sobre a empresa
-- "produtos.html" - Produtos e galerias
-- "contatos.html" - Contactos
-- "privacidade.html" - Política de Privacidade
-- "cookies.html" - Política de Cookies
+- Estruturação de websites com várias páginas
+- Organização e reutilização de estilos CSS
+- Criação de interfaces responsivas
+- Implementação de interatividade com JavaScript
+- Efeitos visuais e animações
+- Resolução de erros e ajustes de navegação
+- Utilização do Git e GitHub para controlo de versões
 
-O projeto utiliza ainda:
+## 💻 Executar localmente
 
-- "style.css" - Estilos e responsividade
-- "script.js" - Funcionalidades JavaScript
-- "imagens/" - Imagens utilizadas no website
+1. Clonar ou descarregar o repositório.
+2. Abrir a pasta do projeto no VS Code.
+3. Abrir o ficheiro `index.html` no navegador ou utilizar a extensão Live Server.
 
-Projeto
+## 📌 Nota
 
-Este projeto foi desenvolvido no âmbito da minha formação em Front-End Development, com o objetivo de consolidar conhecimentos de estruturação HTML, estilização CSS, responsividade e interação com JavaScript.
+O Lusitile Cerâmica é um projeto demonstrativo, desenvolvido para fins de aprendizagem. A empresa apresentada é fictícia e o website não representa uma loja comercial real.
 
-Autora
+## 👩‍💻 Desenvolvido por
 
-Christina Fernandes
+**Christina Fernandes**
+
+Front-End Developer Júnior
+
+[GitHub](https://github.com/ChrisFernandes2025)
+
+[LinkedIn](https://www.linkedin.com/in/christina-fernandes-4b3315180)
+
+---
+
+💜 Projeto desenvolvido com dedicação, aprendizagem e vontade de evoluir na área do desenvolvimento web.
